@@ -1,0 +1,8 @@
+# Planned features
+
+- `prettier-js-prettify-region` - see if [the old branch for this](https://github.com/prettier/prettier-emacs/tree/prettier-js-prettify-region) can be resurrected
+
+# Not planned
+
+- Pure ELisp `diff` implementation - see [an exploration of this](https://github.com/prettier/prettier-emacs/pull/85#issuecomment-3002411848)
+- Daemon support - see [one person's reasoning on this](https://github.com/prettier/prettier-emacs/pull/39#issuecomment-3028184116)
