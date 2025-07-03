@@ -1,6 +1,7 @@
 # Planned features
 
 - `prettier-js-prettify-region` - see if [the old branch for this](https://github.com/prettier/prettier-emacs/tree/prettier-js-prettify-region) can be resurrected
+- Versioned releases - make available on MELPA Stable
 
 # Not planned
 
