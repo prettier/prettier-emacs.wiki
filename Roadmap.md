@@ -1,6 +1,5 @@
 # Planned features
 
-- `prettier-js-prettify-code-block` - run inside an org-mode code block; requested here: [#38](https://github.com/prettier/prettier-emacs/issues/38)
 - Versioned releases - make available on MELPA Stable
 
 # Not planned
