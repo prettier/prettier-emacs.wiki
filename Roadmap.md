@@ -6,4 +6,4 @@
 # Not planned
 
 - Pure ELisp `diff` implementation - see [an exploration of this](https://github.com/prettier/prettier-emacs/pull/85#issuecomment-3002411848)
-- Daemon support - see [one person's reasoning on this](https://github.com/prettier/prettier-emacs/pull/39#issuecomment-3028184116)
+- Daemon support - ~see [one person's reasoning on this](https://github.com/prettier/prettier-emacs/pull/39#issuecomment-3028184116)~ - _added some support anyway in [#91](https://github.com/prettier/prettier-emacs/pull/91)_
